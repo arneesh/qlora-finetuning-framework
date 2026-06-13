@@ -1,0 +1,10 @@
+{"instruction": "Classify the sentiment of this review as positive, negative, or neutral.", "input": "This laptop is incredibly fast and the battery lasts all day. Highly recommend!", "output": "positive"}
+{"instruction": "Classify the sentiment of this review as positive, negative, or neutral.", "input": "Worst purchase ever. Broke after two days and customer service was useless.", "output": "negative"}
+{"instruction": "Classify the sentiment of this review as positive, negative, or neutral.", "input": "It works fine. Nothing special but gets the job done.", "output": "neutral"}
+{"instruction": "Classify the sentiment of this review as positive, negative, or neutral.", "input": "Absolutely love the design and build quality. Worth every penny.", "output": "positive"}
+{"instruction": "Classify the sentiment of this review as positive, negative, or neutral.", "input": "Shipping was delayed and the packaging was damaged.", "output": "negative"}
+{"instruction": "Classify the sentiment of this review as positive, negative, or neutral.", "input": "Average product. I might buy again if the price drops.", "output": "neutral"}
+{"instruction": "Classify the sentiment of this review as positive, negative, or neutral.", "input": "Best headphones I've ever owned. Crystal clear sound.", "output": "positive"}
+{"instruction": "Classify the sentiment of this review as positive, negative, or neutral.", "input": "Stopped working after a week. Complete waste of money.", "output": "negative"}
+{"instruction": "Classify the sentiment of this review as positive, negative, or neutral.", "input": "Decent value for money. Setup was straightforward.", "output": "neutral"}
+{"instruction": "Classify the sentiment of this review as positive, negative, or neutral.", "input": "Outstanding performance! Exceeded my expectations completely.", "output": "positive"}

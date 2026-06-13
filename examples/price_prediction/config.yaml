@@ -1,0 +1,63 @@
+# Price prediction — fine-tune Llama 3.2 3B on product price prompts
+
+project:
+  name: price-prediction
+  seed: 42
+
+model:
+  base_model: meta-llama/Llama-3.2-3B
+  quant_4bit: true
+
+data:
+  source: huggingface
+  dataset_name: arneesh/items_prompts_lite
+  train_split: train
+  val_split: val
+  test_split: test
+  val_size: 500
+  format: prompt_completion
+  prompt_field: prompt
+  completion_field: completion
+
+lora:
+  r: 32
+  dropout: 0.1
+  target_modules:
+    - q_proj
+    - v_proj
+    - k_proj
+    - o_proj
+
+training:
+  epochs: 1
+  batch_size: 32
+  max_sequence_length: 128
+  gradient_accumulation_steps: 1
+  learning_rate: 1e-4
+  weight_decay: 0.001
+  warmup_ratio: 0.01
+  lr_scheduler_type: cosine
+  optimizer: paged_adamw_32bit
+  max_grad_norm: 0.3
+  logging_steps: 5
+  save_steps: 100
+  eval_strategy: steps
+  eval_steps: 100
+
+hub:
+  user: your-hf-username
+  push_to_hub: true
+  private: true
+
+wandb:
+  enabled: true
+  project: price-prediction
+
+lite:
+  enabled: true
+  epochs: 1
+  batch_size: 32
+  lora_r: 32
+  val_size: 500
+  logging_steps: 5
+  save_steps: 100

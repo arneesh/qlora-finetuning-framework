@@ -1,0 +1,60 @@
+# Instruction following — Alpaca-style dataset from Hugging Face
+# Good starting point for general chat / assistant fine-tuning
+
+project:
+  name: instruction-following
+  seed: 42
+
+model:
+  base_model: meta-llama/Llama-3.2-3B
+  quant_4bit: true
+
+data:
+  source: huggingface
+  dataset_name: yahma/alpaca-cleaned
+  train_split: train
+  val_split: train
+  val_size: 500
+  train_size: 10000
+  format: instruction
+  instruction_field: instruction
+  input_field: input
+  response_field: output
+  chat_template: true
+
+lora:
+  r: 32
+  dropout: 0.1
+  target_modules:
+    - q_proj
+    - v_proj
+    - k_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+
+training:
+  epochs: 1
+  batch_size: 4
+  max_sequence_length: 512
+  gradient_accumulation_steps: 4
+  learning_rate: 2e-4
+  logging_steps: 10
+  save_steps: 250
+  max_steps: 1000
+  eval_strategy: steps
+  eval_steps: 250
+
+hub:
+  push_to_hub: false
+
+wandb:
+  enabled: false
+
+lite:
+  enabled: true
+  batch_size: 4
+  lora_r: 16
+  val_size: 200
+  save_steps: 250

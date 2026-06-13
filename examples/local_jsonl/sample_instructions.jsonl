@@ -1,0 +1,8 @@
+{"instruction": "Summarize the following text in one sentence.", "input": "The QLoRA method enables efficient fine-tuning of large language models by training low-rank adapters on quantized weights.", "output": "QLoRA fine-tunes large models efficiently using low-rank adapters on quantized weights."}
+{"instruction": "What is the capital of France?", "input": "", "output": "The capital of France is Paris."}
+{"instruction": "Translate to Spanish.", "input": "Good morning, how are you?", "output": "Buenos días, ¿cómo estás?"}
+{"instruction": "Classify the sentiment as positive, negative, or neutral.", "input": "I absolutely loved this product! It exceeded all my expectations.", "output": "positive"}
+{"instruction": "Classify the sentiment as positive, negative, or neutral.", "input": "Terrible experience. Would not recommend.", "output": "negative"}
+{"instruction": "Extract the price from the product description.", "input": "Title: Wireless Headphones\nCategory: Electronics\nDescription: Premium noise-cancelling headphones with 30h battery.", "output": "$89.99"}
+{"instruction": "Write a haiku about programming.", "input": "", "output": "Code flows like water\nBugs hide in silent shadows\nTests bring the dawn light"}
+{"instruction": "Explain QLoRA in simple terms.", "input": "", "output": "QLoRA lets you fine-tune big AI models on a normal GPU by only training small adapter layers while keeping the main model compressed."}
